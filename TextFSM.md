@@ -135,8 +135,7 @@ One or more 'Value' lines are used to describe each column that will be in the r
 
 Each Value line is of the following format:
 
-```
-*Value* [option[,option...]] name regex```
+*Value* [option[,option...]] name regex
 
 | **Keyword** | **Type** | **Description** |
 |:------------|:---------|:----------------|
@@ -151,13 +150,9 @@ After the Value definitions, the State definitions are described. Each state def
 
 A state definition is of the following format:
 
-```
-
 _stateName
-*^*rule
-*^*rule...
-_
-```
+**^**rule
+**^**rule..._
 
 Multiple state definitions are to be separated by at least one blank line. Rules are described on consecutive lines immediately following the state name and must be indented by white space and a carat ('^').
 
@@ -188,10 +183,7 @@ Each state definition consists of a list of one or more rules. The FSM reads a l
 
 Rules are of the following format:
 
-```
-
-*^*_regex_ [*->* _action_]
-```
+**^**_regex_ [**->** _action_]
 
 _regex_ is a regular expression compared against input lines. The match is performed from the start of the input line, so the carat ('^') although implicit, is required syntax as a reminder of this behavior.
 
@@ -226,17 +218,16 @@ Multiple value substitutions may be placed into a rule regex. The entire expande
 Following a regexp, actions may be described, delimited by '->' and are of the format **'A.B C'**.
 
 Actions are broken down into three optional parts.
-  * A) Line Actions, actions on the input line.
-  * B) Record Actions, actions on the values collected so far.
-  * C) State transition.
+  A) Line Actions, actions on the input line.
+  B) Record Actions, actions on the values collected so far.
+  C) State transition.
 
 If actions are not described i.e. no '->', then the default implicit action is **Next.NoRecord**.
 
 #### Line Actions ####
 
-| **Line Actions** | |
-|:-----------------|:|
 | **Action**       | **Description** |
+|:-----------------|:----------------|
 | **Next**         | Finish with the input line, read in the next and start matching again from the start of the state. This is the default behavior if no line action is specified. |
 | **Continue**     | Retain the current line and do not resume matching from the first rule of the state. Continue processing rules as if a match did not occur (value assignments still occur). |
 
@@ -244,9 +235,8 @@ If actions are not described i.e. no '->', then the default implicit action is *
 
 After the line action is the optional record action, these are separated by a full stop '.'.
 
-| **Record Actions** | |
-|:-------------------|:|
 | **Action**         | **Description** |
+|:-------------------|:----------------|
 | **NoRecord**       | Do nothing. This is the default behavior if no record action is specified. |
 | **Record**         | Record the values collected so far as a row in the return data. Non Filldown values are cleared. Note: No record will be output if there are any 'Required' values that are unassigned. |
 | **Clear**          | Clear non Filldown values. |
@@ -266,7 +256,4 @@ There is a special action 'Error'. This action will terminate all processing and
 
 The syntax for this action is:
 
-```
-
-*^*_regex_ *-> Error* [_word|"string"_]
-```
+**^**_regex_ **-> Error** [_word|"string"_]
