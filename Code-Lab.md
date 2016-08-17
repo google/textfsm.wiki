@@ -1,7 +1,3 @@
-# Table of Contents #
-
-
-
 # Overview #
 
 This codelab is designed to help users of the TextFSM python module in writing new templates. This flexible generic text parser is primarily used for parsing the output of router CLI commands in Python. By writing relatively simple regex based text files, a multitude of command outputs can be parsed with minimal code.
