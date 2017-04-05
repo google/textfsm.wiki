@@ -26,7 +26,7 @@ juniper_version_template, .*, Juniper, sh[[ow]] ve[[rsion]]
 unix_ifcfg_template, hostname[abc].*, .*, ifconfig
 ```
 
-The templates are defined in the first column and the CLI command is defined in the last row. These columns are special and their location is fixed. There is then an optional number of columns in between that can be used to match meta data.
+The templates are defined in the first column and the CLI command is defined in the last column. These columns are special and their location is fixed. There is then an optional number of columns in between that can be used to match meta data.
 
 In our example there have been defined two optional columns for the attributes (meta data) **Hostname** and **Vendor**.
 
