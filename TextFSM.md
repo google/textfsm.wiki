@@ -22,10 +22,10 @@ data = re_table.ParseText(raw_text_data)
 
 # Display result as CSV
 # First the column headers
-', '.join(re_table.header)
+print( ', '.join(re_table.header) )
 # Each row of the table.
 for row in data:
-  ', '.join(row)
+  print( ', '.join(row) )
 ```
 
 The library is executable directly and can be used to check the syntax of a template and compare input with expected output.
