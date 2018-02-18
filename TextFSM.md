@@ -150,9 +150,12 @@ After the Value definitions, the State definitions are described. Each state def
 
 A state definition is of the following format:
 
-_stateName
-**^**rule
-**^**rule..._
+```
+stateName
+ ^rule
+ ^rule
+ ...
+```
 
 Multiple state definitions are to be separated by at least one blank line. Rules are described on consecutive lines immediately following the state name and must be indented by white space and a carat ('^').
 
