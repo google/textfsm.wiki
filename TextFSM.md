@@ -127,7 +127,7 @@ The template file consists of two top level sections.
   * The 'Value' definitions, which describe the columns of data to extract.
   * One or more 'State' definitions, describing the various states of the engine whilst parsing data.
 
-A line is considered a comment if it starts with any optional white space then a hash i.e matches regular expression: **"^\s**#"**.**
+A line is considered a comment if it starts with any optional white space then a hash i.e matches regular expression: `"^\s*#"`.
 
 ### Value definitions ###
 
