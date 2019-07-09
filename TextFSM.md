@@ -157,7 +157,7 @@ stateName
  ...
 ```
 
-Multiple state definitions are to be separated by at least one blank line. Rules are described on consecutive lines immediately following the state name and must be indented by white space and a carat ('^').
+Multiple state definitions are to be separated by at least one blank line. Rules are described on consecutive lines immediately following the state name and must be indented by one or two white spaces and a carat ('^').
 
 Initially, the FSM will begin at the **Start** state. Input is only compared to the current state but a matched line can trigger a transition to a new state.  Evaluation continues line by line until either **EOF** is encountered or the current state transitions to the **End** state.
 
