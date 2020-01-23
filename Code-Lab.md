@@ -87,7 +87,7 @@ We will try the FSM on some input text:
 ```
 $ cat > router_output.txt
 18:42:41.321 PST Sun Feb 8 2009
-$ ./textfsm.py cisco_clock_template router_output.txt
+$ ./parser.py cisco_clock_template router_output.txt
 FSM Template:
 Value Year (\d+)
 Value MonthDay (\d+)
@@ -192,7 +192,7 @@ After this line, we reach EOF and the FSM terminates.
 Run it against the FSM, after saving your template and copying the router output to 'router\_output.txt':
 
 ```
-$;./textfsm.py cisco_version_template router_output.txt
+$ ./parser.py cisco_version_template router_output.txt
 FSM Template:
 Value Version ([^ ,]+)
 Value Uptime (.*)
@@ -265,7 +265,7 @@ Start
 Copy the above raw router output to `router_output.txt`, save the template, and run it:
 
 ```
-$ ./textfsm.py juniper_fpc_template router_output.txt
+$ ./parser.py juniper_fpc_template router_output.txt
 FSM Template:
 Value Slot (\d)
 Value State (\w+)
@@ -307,7 +307,7 @@ State
 Now run the FSM:
 
 ```
-$;./textfsm.py juniper_fpc_template router_output.txt
+$ ./parser.py juniper_fpc_template router_output.txt
 FSM Template:
 Value Slot (\d)
 Value State (\w+)
@@ -471,7 +471,7 @@ Value Filldown Chassis (\S+)
 Now run the text through the FSM again:
 
 ```
-$; /textfsm.py juniper_fpc_template router_output.txt
+$ ./parser.py juniper_fpc_template router_output.txt
 FSM Template:
 Value Filldown Chassis (\S+)
 Value Slot (\d)
@@ -606,7 +606,7 @@ Note above that in the 'Start' state we have a special match for a line of dashe
 Now run the template against the data:
 
 ```
-$ ./textfsm.py route.tmpl routes.txt
+$ ./parser.py route.tmpl routes.txt
 FSM Template:
 Value Protocol (\S)
 Value Type (\S\S)
