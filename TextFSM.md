@@ -33,6 +33,11 @@ The library is executable directly and can be used to check the syntax of a temp
 parser.py [--help] template [input_file [output_file]]
 ```
 
+If installed as a package it will be under the pertinent python version.
+```
+/usr/local/lib/pythonx.y/dist-packages/textfsm/parser.py
+```
+
 ## Data representation ##
 
 At its core, the FSM's purpose is to extract the essential data from a textual data and place it into a tabular representation.
