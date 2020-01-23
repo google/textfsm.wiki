@@ -30,7 +30,7 @@ for row in data:
 
 The library is executable directly and can be used to check the syntax of a template and compare input with expected output.
 ```
-textfsm.py [--help] template [input_file [output_file]]
+parser.py [--help] template [input_file [output_file]]
 ```
 
 ## Data representation ##
